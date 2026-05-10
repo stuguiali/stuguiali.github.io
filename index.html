@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stuguiali - Home</title>
+</head>
+<body>
+    <header class="cabecera">
+        <nav class="main-menu">
+            <ul class="main-list">
+                <li><a href="#">Inicio</a></li>
+                <li>
+                    <a href="#">Material</a>
+                    <ul class="sub-list">
+                        <li><a href="#">Biblioteca</a></li>
+                        <li><a href="#">Examenes</a></li>
+                        <li><a href="#">Apuntes</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">¿Como puedes apoyar?</a></li>
+                <li><a href="#">Curiosidades</a></li>
+                <li><a href="#">Invitame un cafe</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="root">
+        <section class="promedio">
+            <h2 class="promedio-title"> Calcula tu promedio</h2>
+            <form action="">
+                <div><label for="">Criterio 1</label><input type="number" id="txt-cri1"></div>
+                <div><label for="">Criterio 2</label><input type="number" id="txt-cri2"></div>
+                <div><label for="">Criterio 3</label><input type="number" id="txt-cri3"></div>
+                <div><label for="">Promedio: </label>  <p id="txt-resultado"></p></div>
+                <input type="submit" value="Calcular promedio" id="btn-promedio">
+            </form>
+        </section>
+    </main>
+
+    <script src="./logica.js"></script>
+</body>
+</html>
