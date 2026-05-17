@@ -1,3 +1,24 @@
+# stuguiali
+Plataforma para compartir guías de estudios relacionadas a la Ing. Electrónica - UNSAACs
+
+
+[Sitio web Oficial - Ing. Electrónica](https://li.unsaac.edu.pe)
+
+
+# Partes del sitio web
+## Estructura del menu
+[Logo]
+
+- [Inicio](#)
+- [Material](#)
+    - [Biblioteca](#)
+    - [Examenes](#)
+    - [Apuntes](#)
+- [¿Como puedes apoyar?](#)
+- [Curiosidades](#)
+- [Invitame un cafe](#)
+
+> Este sitio web esta hecho con:
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
